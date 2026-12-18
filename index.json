@@ -124,5 +124,23 @@
         "baseUrl": "https://sbxh9.com"
       }
     ]
+  },
+  {
+    "name": "Tachiyomi: Mihon 주소 관리자",
+    "pkg": "eu.kanade.tachiyomi.extension.ko.addressmanager",
+    "apk": "tachiyomi-ko.addressmanager-v1.1.1.apk",
+    "lang": "ko",
+    "code": 200000001,
+    "version": "1.1.1",
+    "nsfw": 0,
+    "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/addressmanager.png",
+    "sources": [
+      {
+        "id": "6732948125109623741",
+        "name": "Mihon 주소 관리자",
+        "lang": "ko",
+        "baseUrl": "https://address-manager.invalid"
+      }
+    ]
   }
 ]

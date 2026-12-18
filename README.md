@@ -1,3 +1,3 @@
 # GeumHun Android Extensions
 
-Distribution files for seven Android extensions.
+Distribution files for eight Android extensions.
