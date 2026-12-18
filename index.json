@@ -128,10 +128,10 @@
   {
     "name": "Tachiyomi: Mihon 주소 관리자",
     "pkg": "eu.kanade.tachiyomi.extension.ko.addressmanager",
-    "apk": "tachiyomi-ko.addressmanager-v1.1.1.apk",
+    "apk": "tachiyomi-ko.addressmanager-v1.1.2.apk",
     "lang": "ko",
-    "code": 200000001,
-    "version": "1.1.1",
+    "code": 200000002,
+    "version": "1.1.2",
     "nsfw": 0,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/addressmanager.png",
     "sources": [
