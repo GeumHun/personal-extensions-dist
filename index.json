@@ -2,10 +2,10 @@
   {
     "name": "Tachiyomi: Toonkor",
     "pkg": "eu.kanade.tachiyomi.extension.ko.toonkor",
-    "apk": "tachiyomi-ko.toonkor-v1.1.12.apk",
+    "apk": "tachiyomi-ko.toonkor-v1.1.13.apk",
     "lang": "ko",
-    "code": 200000012,
-    "version": "1.1.12",
+    "code": 200000013,
+    "version": "1.1.13",
     "nsfw": 0,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/toonkor.png",
     "sources": [
@@ -13,17 +13,17 @@
         "id": "6596496791271983268",
         "name": "Toonkor",
         "lang": "ko",
-        "baseUrl": "https://017.toonkor.net"
+        "baseUrl": "https://019.toonkor.net"
       }
     ]
   },
   {
     "name": "Tachiyomi: Goodtoon 웹툰",
     "pkg": "eu.kanade.tachiyomi.extension.ko.goodtoonwebtoontest",
-    "apk": "tachiyomi-ko.goodtoonwebtoontest-v1.1.11.apk",
+    "apk": "tachiyomi-ko.goodtoonwebtoontest-v1.1.12.apk",
     "lang": "ko",
-    "code": 200000011,
-    "version": "1.1.11",
+    "code": 200000012,
+    "version": "1.1.12",
     "nsfw": 1,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/goodtoon.png",
     "sources": [
@@ -31,17 +31,17 @@
         "id": "760550510744678728",
         "name": "Goodtoon 웹툰",
         "lang": "ko",
-        "baseUrl": "https://www.goodtoon016.com"
+        "baseUrl": "https://www.goodtoon018.com"
       }
     ]
   },
   {
     "name": "Tachiyomi: 11toon",
     "pkg": "eu.kanade.tachiyomi.extension.ko.toon11",
-    "apk": "tachiyomi-ko.toon11-v1.1.4.apk",
+    "apk": "tachiyomi-ko.toon11-v1.1.5.apk",
     "lang": "ko",
-    "code": 200000004,
-    "version": "1.1.4",
+    "code": 200000005,
+    "version": "1.1.5",
     "nsfw": 0,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/toon11.png",
     "sources": [
@@ -92,10 +92,10 @@
   {
     "name": "Tachiyomi: Toki 만화",
     "pkg": "eu.kanade.tachiyomi.extension.ko.dcmanhwa.tokimanga",
-    "apk": "tachiyomi-ko.dcmanhwa.tokimanga-v1.1.8.apk",
+    "apk": "tachiyomi-ko.dcmanhwa.tokimanga-v1.1.9.apk",
     "lang": "ko",
-    "code": 200000008,
-    "version": "1.1.8",
+    "code": 200000009,
+    "version": "1.1.9",
     "nsfw": 1,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/tokimanga.png",
     "sources": [
@@ -103,17 +103,17 @@
         "id": "2734535008699574001",
         "name": "Toki 만화",
         "lang": "ko",
-        "baseUrl": "https://sbxh9.com"
+        "baseUrl": "https://newtoki1.org"
       }
     ]
   },
   {
     "name": "Tachiyomi: Toki 웹툰",
     "pkg": "eu.kanade.tachiyomi.extension.ko.dcmanhwa.tokiwebtoon",
-    "apk": "tachiyomi-ko.dcmanhwa.tokiwebtoon-v1.1.8.apk",
+    "apk": "tachiyomi-ko.dcmanhwa.tokiwebtoon-v1.1.9.apk",
     "lang": "ko",
-    "code": 200000008,
-    "version": "1.1.8",
+    "code": 200000009,
+    "version": "1.1.9",
     "nsfw": 1,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/tokiwebtoon.png",
     "sources": [
@@ -121,17 +121,17 @@
         "id": "5326617696015120946",
         "name": "Toki 웹툰",
         "lang": "ko",
-        "baseUrl": "https://sbxh9.com"
+        "baseUrl": "https://toki43.com"
       }
     ]
   },
   {
     "name": "Tachiyomi: Mihon 주소 관리자",
     "pkg": "eu.kanade.tachiyomi.extension.ko.addressmanager",
-    "apk": "tachiyomi-ko.addressmanager-v1.1.4.apk",
+    "apk": "tachiyomi-ko.addressmanager-v1.1.5.apk",
     "lang": "ko",
-    "code": 200000004,
-    "version": "1.1.4",
+    "code": 200000005,
+    "version": "1.1.5",
     "nsfw": 0,
     "iconUrl": "https://raw.githubusercontent.com/GeumHun/personal-extensions-dist/android/icon/addressmanager.png",
     "sources": [
